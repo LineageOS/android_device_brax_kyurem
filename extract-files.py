@@ -72,6 +72,8 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libutils-v33.so'),
     'vendor/bin/mnld': blob_fixup()
         .replace_needed('libmnl.so', 'libmnl_mtk.so'),
+    'vendor/etc/gnss/agps_profiles_conf2.xml': blob_fixup()
+        .regex_replace(r'(aosp_pos_mode_enable|aosp_profile_enable|bind_nlp_setting_to_supl)="false"', r'\1="true"'),
     (
         'vendor/lib64/hw/mt6835/vendor.mediatek.hardware.pq_aidl-impl.so',
         'vendor/lib64/librt_extamp_intf.so',
