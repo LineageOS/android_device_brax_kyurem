@@ -78,6 +78,7 @@ panel-truly-td4160c-vdo-90hz.ko
 mediatek-drm-gateic.ko
 mediatek-drm-panel-drv.ko
 mediatek-drm.ko
+ledtrig-backlight-drm.ko
 aee_rs.ko
 mmprofile.ko
 mtk-uart-apdma.ko
