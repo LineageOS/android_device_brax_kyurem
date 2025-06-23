@@ -21,6 +21,7 @@ namespace_imports = [
     'device/brax/kyurem',
     'hardware/mediatek',
     'hardware/mediatek/libion_mtk',
+    'hardware/mediatek/libmtkperf_client',
 ]
 
 
@@ -71,9 +72,7 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libmnl.so', 'libmnl_mtk.so'),
     (
         'vendor/lib64/hw/mt6835/vendor.mediatek.hardware.pq_aidl-impl.so',
-        'vendor/lib64/lib_power_applist.so',
         'vendor/lib64/librt_extamp_intf.so',
-        'vendor/lib64/libpowerhal.so',
         'vendor/lib64/libpqxmlparser.so'
     ): blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
@@ -104,7 +103,6 @@ blob_fixups: blob_fixups_user_type = {
         .clear_symbol_version('AHardwareBuffer_unlock')
         .add_needed('libbase_shim.so'),
     (
-        'vendor/lib64/android.hardware.power-service-mediatek.so',
         'vendor/lib64/libnvram.so',
         'vendor/lib64/libtflite_mtk.so'
     ): blob_fixup()

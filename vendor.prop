@@ -205,7 +205,9 @@ ro.vendor.mediatek.platform=MT6835
 ro.vendor.mgk_name=mgk_64_entry_level_k515
 
 # Power
-persist.system.powerhal.applist_enable=1
+vendor.powerhal.interaction.min=10
+vendor.powerhal.interaction.max=50
+vendor.powerhal.interaction.offset=0
 
 # Radio
 persist.radio.multisim.config=dsds
