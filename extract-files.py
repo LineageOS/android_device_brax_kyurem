@@ -66,6 +66,8 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('android.hardware.security.rkp-V2-ndk.so'),
     'vendor/bin/hw/mtkfusionrild': blob_fixup()
         .add_needed('libutils-v33.so'),
+    'vendor/bin/mnld': blob_fixup()
+        .replace_needed('libmnl.so', 'libmnl_mtk.so'),
     (
         'vendor/lib64/hw/mt6835/vendor.mediatek.hardware.pq_aidl-impl.so',
         'vendor/lib64/lib_power_applist.so',
