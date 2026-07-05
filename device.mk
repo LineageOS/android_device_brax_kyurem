@@ -144,6 +144,7 @@ $(call soong_config_set,lineage_health,charging_control_charging_disabled,1)
 
 # Init
 PRODUCT_PACKAGES += \
+    chipinfo \
     fstab.enableswap \
     fstab.mt6835 \
     fstab.mt6835.vendor_ramdisk \

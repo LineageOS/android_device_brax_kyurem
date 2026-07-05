@@ -578,10 +578,6 @@ vendor/lib64/vendor.mediatek.hardware.camera.lomoeffect@1.0.so
 vendor/lib64/vendor.mediatek.hardware.camera.postproc@1.0.so
 vendor/lib64/vendor.mediatek.hardware.camera.security@1.0.so
 
-# Chipset info
-vendor/bin/chipinfo
-vendor/etc/init/chipinfo_init.rc
-
 # Display
 vendor/bin/hw/android.hardware.graphics.composer@3.1-service
 vendor/etc/displayconfig/display_id_4627039422300187648.xml
