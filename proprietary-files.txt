@@ -188,11 +188,6 @@ vendor/lib64/libbt-vendor.so
 # Bluetooth firmware
 vendor/firmware/BT_FW.cfg
 
-# Bluetooth - A2DP
-vendor/lib64/vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so
-vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.1.so
-vendor/lib64/vendor.mediatek.hardware.bluetooth.audio@2.2.so
-
 # Camera
 vendor/bin/hw/mt6835/camerahalserver;SYMLINK=vendor/bin/hw/camerahalserver
 vendor/bin/mt6835/jpegtool;SYMLINK=vendor/bin/jpegtool
