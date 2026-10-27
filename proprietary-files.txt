@@ -953,8 +953,6 @@ vendor/bin/bip_ap
 vendor/bin/ccci_mdinit
 vendor/bin/ccci_rpcd
 vendor/bin/muxreport
-vendor/etc/apdb/APDB_MT6835___W2421
-vendor/etc/apdb/APDB_MT6835___W2421_ENUM
 vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc
 vendor/etc/init/init.bip_ap.rc
 vendor/etc/init/init.cccifsd.rc
