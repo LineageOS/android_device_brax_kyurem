@@ -220,6 +220,9 @@ PRODUCT_USE_DYNAMIC_PARTITIONS := true
 PRODUCT_PACKAGES += \
     android.hardware.fastboot-service.example_recovery
 
+# Platform
+TARGET_BOARD_PLATFORM := mt6835
+
 # Properties
 include hardware/mediatek/configs/properties/vendor_logtag.mk
 
