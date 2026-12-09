@@ -87,36 +87,6 @@ drm.service.enabled=true
 ro.vendor.mediatek.version.branch=alps-mp-t0.mp1
 ro.vendor.mediatek.version.release=alps-mp-t0.mp1.rc-V11.291.t0mp1rc.k6985v1.64_P27
 
-# Factory (ODM)
-ro.odm.64B_project=1
-ro.odm.board_network_type=GB/WB/LfB/LtB/NB
-ro.odm.cust=odm
-ro.odm.del_lan_switch_btn=1
-ro.odm.doujia_dog_free=1
-ro.odm.dual_mic_support=1
-ro.odm.factory_board=MTK
-ro.odm.factory_calibration01=1
-ro.odm.factory_default_lang_en=1
-ro.odm.factory_hide_drm_info=0
-ro.odm.factory_hisense_aging_wifi_gsensor=0
-ro.odm.factory_stk_version_dialog=0
-ro.odm.factory_symp_ctp_bevel_angle=0
-ro.odm.factory_test=1
-ro.odm.factory_test_wbg=0
-ro.odm.factory_walton_k80_version_2sn=0
-ro.odm.fingerprint=ft9399_tee
-ro.odm.fingerprint_module=1
-ro.odm.hide_pcba_ata_flag=1
-ro.odm.hor_cali=1
-ro.odm.hor_cali_show_settings_menu=1
-ro.odm.otg=1
-ro.odm.psensor_cali=0
-ro.odm.rear_camera_sub=1
-ro.odm.sar_sensor=1
-ro.odm.tee=5
-ro.odm.underscreen_light_cali=0
-ro.odm.usb3_func=0
-
 # Fingerprint
 persist.vendor.fingerprint.type=side
 persist.vendor.fingerprint.sensor_location=720|660|100|local:4627039422300187648

@@ -649,28 +649,6 @@ vendor/lib64/vendor.mediatek.hardware.pq@2.8.so
 vendor/lib64/vendor.mediatek.hardware.pq@2.9.so
 vendor/lib64/vendor.mediatek.hardware.pq_aidl-V1-ndk.so
 
-# Factory
-vendor/app/HorCali/HorCali.apk
-vendor/app/SensorHub/SensorHub.apk
-vendor/bin/atcid
-vendor/bin/factory
-vendor/bin/meta_tst
-vendor/etc/factory.ini
-vendor/etc/partition_permission.sh
-vendor/lib64/mt6835/libacdk.so;SYMLINK=vendor/lib64/libacdk.so
-vendor/lib64/libem_sensor_jni.so;SYMLINK=vendor/app/SensorHub/lib/arm64/libem_sensor_jni.so
-vendor/lib64/libfft_vendor.so
-vendor/lib64/libkmsetkey.so
-vendor/lib64/libminiui.so
-vendor/lib64/libprizeem_sensor_jni.so;SYMLINK=vendor/app/HorCali/lib/arm64/libprizeem_sensor_jni.so
-vendor/lib64/libwifical.so
-vendor/lib64/libwifinvram.so
-vendor/lib64/libwifitest.so
-vendor/lib64/vendor.mediatek.hardware.atci@1.0.so
-vendor/res/images/lcd_test_00.png
-vendor/res/images/lcd_test_01.png
-vendor/res/images/lcd_test_02.png
-
 # Fingerprint
 vendor/lib64/hw/fingerprint.default.so:vendor/lib64/hw/fingerprint.mt6835.so;FIX_SONAME
 

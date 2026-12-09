@@ -65,13 +65,6 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/bin/hw/mtkfusionrild': blob_fixup()
         .add_needed('libutils-v33.so'),
     (
-        'vendor/bin/factory',
-        'vendor/lib64/android.hardware.power-service-mediatek.so',
-        'vendor/lib64/libnvram.so',
-        'vendor/lib64/libtflite_mtk.so'
-    ): blob_fixup()
-        .add_needed('libbase_shim.so'),
-    (
         'vendor/lib64/hw/mt6835/vendor.mediatek.hardware.pq_aidl-impl.so',
         'vendor/lib64/lib_power_applist.so',
         'vendor/lib64/librt_extamp_intf.so',
@@ -103,6 +96,12 @@ blob_fixups: blob_fixups_user_type = {
         .clear_symbol_version('AHardwareBuffer_lock')
         .clear_symbol_version('AHardwareBuffer_release')
         .clear_symbol_version('AHardwareBuffer_unlock')
+        .add_needed('libbase_shim.so'),
+    (
+        'vendor/lib64/android.hardware.power-service-mediatek.so',
+        'vendor/lib64/libnvram.so',
+        'vendor/lib64/libtflite_mtk.so'
+    ): blob_fixup()
         .add_needed('libbase_shim.so'),
     'vendor/lib64/libcodec2_hidl@1.0-v33.so': blob_fixup()
         .replace_needed('libstagefright_bufferqueue_helper.so', 'libstagefright_bufferqueue_helper-bp2a.so')
