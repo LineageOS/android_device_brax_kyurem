@@ -633,6 +633,9 @@ vendor/lib64/vendor.mediatek.hardware.pq@2.8.so
 vendor/lib64/vendor.mediatek.hardware.pq@2.9.so
 vendor/lib64/vendor.mediatek.hardware.pq_aidl-V1-ndk.so
 
+# eUICC - from Pacman C5.0-261112-1938
+product/priv-app/EuiccGoogle/EuiccGoogle.apk;PRESIGNED|bcd1179af6dffd9693a4eaaa2e12c13e09de6794
+
 # Fingerprint
 vendor/lib64/hw/fingerprint.default.so:vendor/lib64/hw/fingerprint.mt6835.so;FIX_SONAME
 
