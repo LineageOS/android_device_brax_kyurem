@@ -191,7 +191,6 @@ vendor/firmware/BT_FW.cfg
 
 # Camera
 vendor/bin/hw/mt6835/camerahalserver;SYMLINK=vendor/bin/hw/camerahalserver
-vendor/bin/mt6835/jpegtool;SYMLINK=vendor/bin/jpegtool
 vendor/etc/init/camerahalserver.rc
 vendor/etc/tp_mfnr/IQParam.bin
 vendor/etc/tp_sfnr/IQParam.bin
