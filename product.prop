@@ -36,9 +36,6 @@ ro.fm.fake_chan_3=10750 -205
 # FUSE
 persist.sys.fuse.passthrough.enable=true
 
-# RKP
-remote_provisioning.hostname=remoteprovisioning.googleapis.com
-
 # zRAM
 mm.zram.maintenance.first_delay_seconds=86400
 mm.zram.maintenance.periodic_delay_seconds=86400
