@@ -15,4 +15,8 @@ PRODUCT_MANUFACTURER := BraX
 PRODUCT_MODEL := BraX3
 PRODUCT_NAME := lineage_kyurem
 
-PRODUCT_BUILD_PROP_OVERRIDES += DeviceName=BraX3
+PRODUCT_BUILD_PROP_OVERRIDES += \
+    DeviceName=BraX3 \
+    DeviceProduct=BraX3 \
+    SystemDevice=BraX3 \
+    SystemName=BraX3
