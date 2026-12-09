@@ -983,7 +983,6 @@ vendor/bin/hw/mtkfusionrild
 vendor/bin/bip_ap
 vendor/bin/ccci_mdinit
 vendor/bin/ccci_rpcd
-vendor/bin/ipsec_mon
 vendor/bin/muxreport
 vendor/etc/apdb/APDB_MT6835___W2421
 vendor/etc/apdb/APDB_MT6835___W2421_ENUM
@@ -992,7 +991,6 @@ vendor/etc/init/init.bip_ap.rc
 vendor/etc/init/init.cccifsd.rc
 vendor/etc/init/init.cccimdinit.rc
 vendor/etc/init/init.cccirpcd.rc
-vendor/etc/init/ipsec_mon.rc
 vendor/etc/init/mtkrild.rc
 vendor/etc/init/muxreport.rc
 vendor/etc/init/networksetting.rc
