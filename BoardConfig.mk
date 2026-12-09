@@ -5,7 +5,7 @@
 
 BUILD_BROKEN_DUP_RULES := true
 
-DEVICE_PATH := device/brax/X3
+DEVICE_PATH := device/brax/kyurem
 KERNEL_PATH := $(DEVICE_PATH)-kernel
 
 # Architecture
@@ -199,4 +199,4 @@ WIFI_HAL_INTERFACE_COMBINATIONS += ,{{{STA}, 1}, {{NAN}, 1}}
 WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 
 # Include the proprietary files BoardConfig.
-include vendor/brax/X3/BoardConfigVendor.mk
+include vendor/brax/kyurem/BoardConfigVendor.mk

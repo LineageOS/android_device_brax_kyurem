@@ -18,7 +18,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
-    'device/brax/X3',
+    'device/brax/kyurem',
     'hardware/mediatek',
 ]
 
@@ -172,7 +172,7 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'X3',
+    'kyurem',
     'brax',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
