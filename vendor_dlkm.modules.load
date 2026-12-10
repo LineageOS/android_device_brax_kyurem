@@ -28,7 +28,6 @@ c2k_usb_f_via_ets.ko
 c2k_usb_f_via_modem.ko
 mtk_u_ether.ko
 mtk_usb_f_rndis.ko
-rps_perf.ko
 mtk_battery_oc_throttling.ko
 mtk_low_battery_throttling.ko
 mtk_dynamic_loading_throttling.ko
@@ -79,9 +78,6 @@ snd-soc-mtk-scp-ultra.ko
 mt6835-mt6377.ko
 mddp.ko
 mtk_qos.ko
-powerhal_cpu_ctrl.ko
-touch_boost.ko
-mtk_ioctl_touch_boost.ko
 atf_logger.ko
 vcp.ko
 mtk_jpeg.ko
@@ -117,12 +113,6 @@ mtk-lpm-dbg-mt6835.ko
 pmsr.ko
 spmtwam.ko
 vdec-fmt.ko
-mtk_perf_common.ko
-task_turbo.ko
-cpufreq_sugov_ext.ko
-scheduler.ko
-mtk_core_ctl.ko
-cpuqos_v3.ko
 camera_fdvt_isp51.ko
 cpudvfs.ko
 imgsensor_isp6s.ko
@@ -131,8 +121,6 @@ mtk_rpmsg_mbox.ko
 mtk-mbox.ko
 mtk_tinysys_ipi.ko
 mcupm.ko
-mtk_fpsgo.ko
-mtk_perf_ioctl.ko
 scp.ko
 hf_manager.ko
 sensorhub.ko
@@ -146,8 +134,6 @@ devmpu.ko
 clk-disable-unused.ko
 mtk-pm-domain-disable-unused.ko
 arm_dsu_pmu.ko
-uload_ind.ko
-load_track.ko
 sec.ko
 widevine_driver.ko
 mtk_disp_sec.ko

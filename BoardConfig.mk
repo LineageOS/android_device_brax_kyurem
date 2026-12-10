@@ -55,7 +55,8 @@ BOARD_USES_GENERIC_KERNEL_IMAGE := true
 TARGET_KERNEL_SOURCE := kernel/brax/mt6835
 TARGET_KERNEL_CONFIG := \
     gki_defconfig \
-    mgk_64_k515_defconfig
+    mgk_64_k515.config \
+    lineage.config
 TARGET_KERNEL_CONFIG_EXT := $(TARGET_KERNEL_SOURCE)/kernel/configs/entry_level.config
 TARGET_KERNEL_DTB := \
     mediatek/mt6835.dtb \

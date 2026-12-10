@@ -158,7 +158,6 @@ mtk_mdpm.ko
 reboot-mode.ko
 syscon-reboot-mode.ko
 reset-ti-syscon.ko
-powerhal_cpu_ctrl.ko
 mtk-cqdma.ko
 mtk_sync.ko
 cfg80211.ko
@@ -177,6 +176,4 @@ bus-parity.ko
 clk-disable-unused.ko
 mtk-pm-domain-disable-unused.ko
 arm_dsu_pmu.ko
-uload_ind.ko
-load_track.ko
 sec.ko
