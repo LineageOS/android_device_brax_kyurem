@@ -10,5 +10,13 @@
   {
     "repository": "android_hardware_samsung_slsi_nfc",
     "target_path": "hardware/samsung_slsi/nfc"
+  },
+  {
+    "repository": "android_kernel_brax_mt6835",
+    "target_path": "kernel/brax/mt6835"
+  },
+  {
+    "repository": "android_kernel_brax_mt6835-modules",
+    "target_path": "kernel/brax/mt6835-modules"
   }
 ]
