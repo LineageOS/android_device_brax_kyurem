@@ -9,9 +9,9 @@ $(call inherit-product, device/brax/kyurem/device.mk)
 # Inherit from the LineageOS configuration.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
-PRODUCT_BRAND := BraX
+PRODUCT_BRAND := Brax
 PRODUCT_DEVICE := kyurem
-PRODUCT_MANUFACTURER := BraX
+PRODUCT_MANUFACTURER := Brax
 PRODUCT_MODEL := BraX3
 PRODUCT_NAME := lineage_kyurem
 
