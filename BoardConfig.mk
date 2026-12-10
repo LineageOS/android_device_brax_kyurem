@@ -6,7 +6,6 @@
 BUILD_BROKEN_DUP_RULES := true
 
 DEVICE_PATH := device/brax/kyurem
-KERNEL_PATH := $(DEVICE_PATH)-kernel
 
 # Architecture
 TARGET_ARCH := arm64
@@ -49,32 +48,51 @@ BOARD_MKBOOTIMG_INIT_ARGS += \
     --header_version $(BOARD_INIT_BOOT_HEADER_VERSION)
 
 BOARD_KERNEL_IMAGE_NAME := Image.lz4
-BOARD_USES_GENERIC_KERNEL_IMAGE := true
+BOARD_KERNEL_SEPARATED_DTBO := true
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
+BOARD_USES_GENERIC_KERNEL_IMAGE := true
 
-TARGET_PREBUILT_KERNEL := $(KERNEL_PATH)/$(BOARD_KERNEL_IMAGE_NAME)
-TARGET_PREBUILT_KERNEL_HEADERS := $(KERNEL_PATH)/kernel-uapi-headers.tar.gz
-BOARD_PREBUILT_DTBIMAGE_DIR := $(KERNEL_PATH)/dtb
-BOARD_PREBUILT_DTBOIMAGE := $(KERNEL_PATH)/dtbo.img
+TARGET_KERNEL_SOURCE := kernel/brax/mt6835
+TARGET_KERNEL_CONFIG := \
+    gki_defconfig \
+    mgk_64_k515_defconfig
+TARGET_KERNEL_CONFIG_EXT := $(TARGET_KERNEL_SOURCE)/kernel/configs/entry_level.config
+TARGET_KERNEL_DTB := \
+    mediatek/mt6835.dtb \
+    mediatek/k6835v1_64.dtbo
 
-BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PATH)/modules/vendor_dlkm.modules.load))
-BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PATH)/modules/vendor_ramdisk.modules.load))
-BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PATH)/modules/vendor_ramdisk.modules.load.recovery))
+TARGET_KERNEL_EXT_MODULE_ROOT := $(TARGET_KERNEL_SOURCE)-modules
+TARGET_KERNEL_EXT_MODULES := \
+    connectivity/common \
+    connectivity/bt/mt66xx/wmt \
+    connectivity/connfem \
+    connectivity/fmradio \
+    connectivity/gps/gps_pwr \
+    connectivity/gps/gps_scp \
+    connectivity/wlan/adaptor \
+    connectivity/wlan/core/gen4m \
+    gpu
 
-ALL_VENDOR_RAMDISK_MODULES := $(sort $(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD) $(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD))
-BOARD_KERNEL_MODULE_DIR := $(KERNEL_PATH)/modules
-BOARD_VENDOR_KERNEL_MODULES := $(addprefix $(BOARD_KERNEL_MODULE_DIR)/,$(BOARD_VENDOR_KERNEL_MODULES_LOAD))
-BOARD_VENDOR_RAMDISK_KERNEL_MODULES := $(addprefix $(BOARD_KERNEL_MODULE_DIR)/,$(ALL_VENDOR_RAMDISK_MODULES))
+TARGET_KERNEL_ADDITIONAL_FLAGS += \
+    BT_PLATFORM=connac1x \
+    LOG_TAG=[BT_Drv][wmt] \
+    CONFIG_FM_USER_LOAD=1 \
+    CONFIG_MTK_COMBO_WIFI_HIF=axi \
+    CONNAC_VER=1_0 \
+    MTK_ANDROID_EMI=y \
+    MTK_ANDROID_WMT=y \
+    MTK_COMBO_CHIP=SOC2_1X1 \
+    MTK_WLAN_SERVICE=yes \
+    WIFI_IP_SET=1 \
+    WLAN_CHIP_ID=6835
 
-BOARD_VENDOR_KERNEL_MODULES += \
-    $(BOARD_KERNEL_MODULE_DIR)/bt_drv_connac1x.ko \
-    $(BOARD_KERNEL_MODULE_DIR)/connfem.ko \
-    $(BOARD_KERNEL_MODULE_DIR)/fmradio_drv_mt6631_6635.ko \
-    $(BOARD_KERNEL_MODULE_DIR)/gps_drv_stp.ko \
-    $(BOARD_KERNEL_MODULE_DIR)/gps_pwr.ko \
-    $(BOARD_KERNEL_MODULE_DIR)/wlan_drv_gen4m_6835.ko \
-    $(BOARD_KERNEL_MODULE_DIR)/wmt_chrdev_wifi.ko \
-    $(BOARD_KERNEL_MODULE_DIR)/wmt_drv.ko
+TARGET_KERNEL_CLANG_VERSION := r450784e
+TARGET_KERNEL_CLANG_PATH := $(abspath .)/prebuilts/clang/kernel/$(HOST_PREBUILT_TAG)/clang-$(TARGET_KERNEL_CLANG_VERSION)
+
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/vendor_dlkm.modules.load))
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/vendor_ramdisk.modules.load))
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/vendor_ramdisk.modules.load.recovery))
+BOOT_KERNEL_MODULES := $(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD) $(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD)
 
 # Partitions
 AB_OTA_PARTITIONS += \
