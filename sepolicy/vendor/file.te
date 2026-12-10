@@ -1,2 +1,5 @@
+# Charger
+type sysfs_charger, fs_type, sysfs_type;
+
 # Fingerprint
 type ff_data_file, file_type, data_file_type;
