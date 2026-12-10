@@ -1,5 +1,6 @@
 ilitek_v3.ko
 focaltech_ft8057s.ko
+omnivision_tcm.ko
 clk-dbg-mt6835.ko
 spmi-mtk-mpu.ko
 gz_trusty_mod.ko

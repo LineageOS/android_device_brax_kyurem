@@ -74,6 +74,7 @@ spi_slave.ko
 panel-huike-ili9883-vdo.ko
 panel-huayin-ft8057s-vdo.ko
 panel-huashi-ili9883-vdo.ko
+panel-truly-td4160c-vdo-90hz.ko
 mediatek-drm-gateic.ko
 mediatek-drm-panel-drv.ko
 mediatek-drm.ko
@@ -169,3 +170,5 @@ emi-mpu.ko
 mediatek-cpufreq-hw.ko
 mtk-swpm-perf-arm-pmu.ko
 sec_nfc.ko
+cs_notifier.ko
+cs_usb_broadcast.ko

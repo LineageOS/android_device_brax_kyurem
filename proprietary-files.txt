@@ -1105,6 +1105,9 @@ vendor/lib64/vendor.trustonic.tee.tui@1.0.so
 vendor/lib64/vendor.trustonic.tee@1.0.so
 vendor/lib64/vendor.trustonic.tee@1.1.so
 
+# Touchpanel firmware
+vendor/firmware/PR2100132525-td4160c_TM6.56_lvb_spi_hdl.img
+
 # Widevine
 vendor/bin/hw/android.hardware.drm-service.widevine
 vendor/etc/init/android.hardware.drm-service.widevine.rc
