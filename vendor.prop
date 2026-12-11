@@ -205,6 +205,7 @@ ro.vendor.mediatek.platform=MT6835
 ro.vendor.mgk_name=mgk_64_entry_level_k515
 
 # Power
+vendor.powerhal.disp.idle_support=false
 vendor.powerhal.interaction.offset=0
 
 # Radio
