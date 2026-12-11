@@ -4,10 +4,8 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="org.lineageos.euicc.overlay.lineage.target">
-
-    <overlay
-        android:isStatic="true"
-        android:priority="350"
-        android:targetPackage="org.lineageos.euicc" />
+          package="org.lineageos.euicc.overlay.lineage.target">
+    <overlay android:targetPackage="org.lineageos.euicc"
+             android:isStatic="true"
+             android:priority="350" />
 </manifest>

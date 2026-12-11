@@ -6,4 +6,5 @@
 runtime_resource_overlay {
     name: "FrameworksResOverlay",
     vendor: true,
+    aaptflags: ["--keep-raw-values"],
 }
