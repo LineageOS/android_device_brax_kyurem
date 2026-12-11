@@ -209,7 +209,8 @@ $(call inherit-product, hardware/mediatek/overlay/mssi.mk)
 
 PRODUCT_PACKAGES += \
     FrameworksResOverlay \
-    SettingsResOverlay
+    SettingsResOverlay \
+    SystemUIResOverlay
 
 PRODUCT_PACKAGES += \
     NcmTetheringOverlay
