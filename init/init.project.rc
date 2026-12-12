@@ -37,10 +37,10 @@ on post-fs-data
     chmod 0660 /dev/spm
     chown system system /dev/spm
 
-#fingerprint
-    chown system system  /dev/spidev1.0
+    # Fingerprint
     chmod 0666 /dev/focaltech_fp
-    chmod 0666 /dev/spidev1.0
+
+    mkdir /data/vendor/focaltech 0770 system system
 
 on init
     # Refer to http://source.android.com/devices/tech/storage/index.html
