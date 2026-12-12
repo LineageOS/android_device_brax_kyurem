@@ -1108,8 +1108,6 @@ vendor/etc/vintf/manifest/manifest_android.hardware.drm-service.widevine.xml
 vendor/lib64/libwvaidl.so
 
 # WiFi
-vendor/bin/wmt_launcher
-vendor/bin/wmt_loader
 vendor/etc/init/init.connfem.rc
 vendor/etc/init/init.wlan_drv.rc
 vendor/etc/init/init.wmt_drv.rc
