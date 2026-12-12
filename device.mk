@@ -83,6 +83,10 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.camera.raw.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.raw.xml \
     frameworks/native/data/etc/android.hardware.camera.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.xml
 
+# Connectivity
+PRODUCT_PACKAGES += \
+    wmt_loader
+
 # Display
 PRODUCT_PACKAGES += \
     android.hardware.memtrack-service.mediatek
@@ -150,7 +154,6 @@ PRODUCT_PACKAGES += \
     chipinfo \
     fstab.mt6835 \
     fstab.mt6835.vendor_ramdisk \
-    init_connectivity.rc \
     init.connectivity.common.rc \
     init.connectivity.rc \
     init.modem.rc \
